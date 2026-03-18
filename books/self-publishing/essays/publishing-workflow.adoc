@@ -1,0 +1,7 @@
+
+[[flujo-trabajo]]
+== Flujo de trabajo
+
+=== Las seis fases
+
+image::../images/flujo-publicacion-libros.svg[]

@@ -1,0 +1,114 @@
+[[por-que]]
+== Por qué
+
+[quote, Rob Fitzpatrick, Write Useful Books]
+____
+Design, test, and refine nonfiction that is able to endure for years, get recommended, and grow on its own.
+____
+
+[[reto-publicar]]
+=== El reto de publicar
+
+Escribir consume tiempo y energía. Auto-publicarse desvía toda esa energía hacia cosas que no son escribir: maquetar, revisar márgenes, pelear con formatos. Este libro nace de mi necesidad de automatizar todo eso para centrarme en lo que importa: escribir.
+
+[[por-que-escribir]]
+=== Por qué escribir
+
+Necesito un espacio para la introspección, para pensar y ordenar ideas. Necesito pararme y profundizar en lo que me interesa, no quedarme en la superficie. Por mucho que uno lea, la información no se acaba. Necesito dejar de meter información en mi cerebro para ver cómo se relaciona, cuáles son las consecuencias, en qué me afecta y para qué me sirve.
+
+// TODO: meter cita aquí
+Feynman decía: "si no puedes explicarlo con palabras simples, no lo entiendes suficientemente bien". Yo escribo para pensar, procesar información y profundizar en lo que entiendo.
+
+[[textos-genericos]]
+=== ¡Los textos genéricos han muerto!
+
+Los LLM me abruman, me cansan y me aburren. ¿Cuál es el valor de escribir cuando un LLM puede generar un libro entero con un prompt de 2 líneas?
+
+Los textos genéricos sobre cualquier tema han pasado a tener coste cero. Y también valor cero.
+
+Siempre me ha gustado la gente que comparte experiencias personales. La comunidad de desarrollo de software está orgullosa de compartir abiertamente éxitos y fracasos, y una experiencia real, que aplica a un contexto concreto y un momento dado, es un tesoro.
+
+=== Por qué en primera persona
+
+// TODO: links a las secciones anteriores
+Escribir es una necesidad personal de introspección y una estrategia para procesar información y llegar a conclusiones. Si los textos genéricos han pasado a costar y valer cero gracias a los LLM, solo nos queda escribir en primera persona.
+
+Cuando escribo, soy subjetivo. Si afirmo ser objetivo, estoy siendo poco consciente de mis sesgos.
+
+=== Mi opinión y mis experiencias: ¿A quién le importan?
+
+Por supuesto que me gustaría ser el faro de occidente y tener miles de ávidos lectores esperando mi siguiente entrega. Una vez escribí un tuit sobre kanban que tuvo 200 retuits y todavía lo recuerdo. He fantaseado con escribir algo que se haga viral y monetice.
+
+La viralidad y la monetización me envenenan. Me desvían de tener una relación sana con la escritura y de disfrutar escribiendo.
+
+Asumo que puedo no interesar a nadie y que sin embargo escribir habrá valido la pena.
+
+=== Todo está ya escrito
+
+Incluso si asumimos que eso que voy a escribir ya lo ha escrito alguien antes, tengo valor como curador de contenidos. Porque de todo el material disponible, tu selección, tu sesgo, tu manera concreta de conectar las piezas, son únicos. Nadie más tiene exactamente tus lecturas, tus experiencias ni tu forma de hilar ideas. Esa combinación irrepetible justifica escribir, aunque el tema no sea nuevo.
+
+
+[[por-que-publicar]]
+=== Por qué publicar
+
+¿Soy honesto conmigo mismo si digo que buscar que me lean me envenena y a la vez me esfuerzo en publicar? Si no quiero que me lean, me lo guardo para mí y pista.
+
+Soy un finalizador terrible. Cuando un proyecto está encauzado, mentalmente paso a otra cosa. Pero admiro a la gente capaz de perseguir hasta el más mínimo de los detalles hasta dejarlo todo fino. ¿Si la idea ya está esbozada, para qué atornillarla? ¿Si la idea está atornillada, para qué pulirla? A mí el reto de publicar me ayuda a finalizar, a no quedarme en el esbozo, a atornillar y pulir.
+
+Como decía al principio: necesito parar. Finalizar me obliga a parar y no pasar a lo siguiente. Me sale natural cuidar de la visión global, pero no está en mi naturaleza la atención a los detalles. Tener que pulir los detalles me ayuda a parar.
+
+Escribir es el Yo, pero el texto solo está finalizado cuando cualquier otro podría leerlo.
+
+También necesito conectar y contribuir: no hay mayor gozo que encontrarte a alguien que ve el mundo como tú. Escribir me ha ayudado muchas veces a ello.
+
+=== Por qué publicar un libro
+
+¿Siguen teniendo sentido los libros? ¿No basta con compilaciones de artículos o vídeos de YouTube?
+
+Un libro te obliga a construir un argumento coherente a lo largo de capítulos, no solo a lanzar ideas sueltas. Es un compromiso con la profundidad: cada capítulo tiene que sostener al siguiente. A mí esa estructura me fuerza a pensar mejor de lo que pensaría con un post de blog.
+
+[[no-soy-experto]]
+=== Pero no soy un experto
+
+Cuanto más me apetece escribir sobre algo es cuando estoy aprendiendo, pero cuanto más familiar se me hace una idea, peor soy explicándola y menos ganas tengo.
+
+La mejor manera de aprender es enseñar: escribir un artículo, preparar una charla o diseñar un taller.
+
+¿Soy un impostor? Me ayuda ser honesto: acompañar lo que escribo en primera persona explicando quién soy, cuál es mi experiencia y en qué contexto me muevo.
+
+Escribiendo en primera persona puedo ser egocéntrico, pero también humilde: no escribo desde lo alto de un monte con los 10 mandamientos de la verdad suprema. Solo soy yo, desde el barro, haciendo por vivir.
+
+[[por-que-auto-publicar]]
+=== Por qué auto-publicar
+
+Te quedas con mucho más margen. ((Print on demand)) revolucionó la manera de publicar, y lo que tengas puede no interesar a una editorial. Además, auto-publicar te da el control creativo total: tú decides la portada, el formato, el ritmo. No dependes de que alguien apruebe tu propuesta ni de plazos que no son tuyos. El proceso es tuyo de principio a fin.
+
+[[print-on-demand]]
+=== Bajo demanda
+
+Aunque a algunos no les gusta cite:[Erhardt2024], el print on demand supone una oportunidad única para desarrolladores como yo. No necesitas inventario, no hay inversión inicial y tu libro está disponible en distribución global desde el primer día. Publicas cuando quieres, actualizas cuando quieres.
+
+=== Resumen final
+
+Escribir es pensar. Publicar es finalizar. Auto-publicar es libertad. Este libro existe porque necesito las tres cosas, y porque creo que automatizar lo tedioso es la mejor manera de proteger lo que importa: las palabras. Solo soy yo, desde el barro, haciendo por vivir.
+
+[plantuml,mindmap-example,png]
+----
+@startmindmap
+* Por qué
+right side
+** Escribir
+*** Pensar y profundizar
+*** Los textos genéricos\nhan muerto
+*** En primera persona
+*** Curador de contenidos
+left side
+** Publicar
+*** Finalizar y parar
+*** Conectar y contribuir
+*** No hace falta ser experto
+** Auto-publicar
+*** Más margen
+*** Print on demand
+@endmindmap
+----

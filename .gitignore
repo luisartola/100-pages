@@ -1,0 +1,31 @@
+# Output directory
+output/
+
+# Diagram cache
+.asciidoctor/
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Build artifacts
+*.pdf
+*.html
+*.epub
+*.mobi
+!README.adoc
+
+# Docker
+.docker/
+checklist.txt

@@ -1,0 +1,31 @@
+== Guía de escritura
+
+=== Lista de revisión antes de finalizar un capítulo
+
+Jordi Colomé, en _Cómo escribir claro_ cite:[Colome2011], propone esta lista de revisión:
+
+* ¿He eliminado todas las palabras innecesarias?
+* ¿Estoy usando voz activa siempre que es posible?
+* ¿Mis afirmaciones son positivas y definidas?
+* ¿El tiempo verbal es consistente?
+* ¿El tono es consistente?
+* ¿Uso las mismas reglas para puntuación, paréntesis y puntos suspensivos?
+* ¿El lenguaje es específico y concreto?
+* ¿Cada párrafo desarrolla una sola idea?
+* ¿Mi voz es auténtica y consistente?
+* ¿La apertura atrapa al lector?
+* ¿El cierre deja una impresión fuerte?
+* ¿Lo he leído en voz alta para comprobar la fluidez?
+* ¿He eliminado todo lo que no aporta valor al lector?
+
+=== Estructura simple: capítulos, secciones, párrafos
+
+Reglas basadas en cite:[UsefulBooks].
+
+* Agrupa las frases en párrafos, los párrafos en secciones y las secciones en capítulos.
+* Usa solo tres niveles: capítulos, secciones y párrafos.
+* Cada párrafo desarrolla una sola idea. Mueve las frases que no contribuyan a esa idea a otro párrafo, o elimínalas. Mantén los párrafos cortos.
+* Cada sección agrupa párrafos bajo un título que expresa su idea clave. Ordena los párrafos para desarrollar esa idea de forma progresiva.
+* Los títulos de las secciones resumen el capítulo: expresan las ideas y el orden en que se desarrollan.
+* Abre cada capítulo, sección o párrafo con lo más importante.
+* Cierra con impacto. Elimina resúmenes repetitivos.

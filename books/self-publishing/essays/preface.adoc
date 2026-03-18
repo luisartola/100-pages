@@ -1,0 +1,10 @@
+Este libro es una reflexión personal sobre el acto de escribir y publicar de forma independiente.
+
+El <<por-que,primer capítulo>> recorre las preguntas que me llevaron hasta aquí. En <<por-que-escribir>> exploro por qué escribir es, para mí, una necesidad: un espacio para la introspección y para procesar lo que aprendo. En <<textos-genericos>> me pregunto qué valor tiene escribir en un mundo donde los LLM generan texto a coste cero, y por qué solo nos queda hacerlo en primera persona.
+
+En <<por-que-publicar>> intento ser honesto sobre por qué, a pesar de todo, me esfuerzo en publicar. No soy un escritor profesional ni un experto en nada en particular; en <<no-soy-experto>> hablo de cómo me reconcilio con eso. En <<por-que-auto-publicar>> y <<print-on-demand>> cuento por qué he elegido la auto-publicación y el print on demand como vehículo.
+
+El libro también tiene una vertiente práctica. En <<uso-llm>> describo cómo uso los LLM para la corrección de pruebas, y en <<flujo-trabajo>> presento el flujo de trabajo completo que sigo para pasar de un borrador a un libro publicado.
+
+Cada capítulo puede leerse de forma independiente. No hay un orden obligatorio.
+

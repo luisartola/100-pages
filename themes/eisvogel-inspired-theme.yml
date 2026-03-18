@@ -1,0 +1,282 @@
+# Eisvogel-Inspired Professional Technical Book Theme
+# Based on the Wandmalfarbe/pandoc-latex-template Eisvogel theme
+# Adapted for Asciidoctor PDF
+
+extends: default
+
+page:
+  # Book-like layout
+  size: Letter
+  layout: portrait
+  margin: [0.75in, 1in, 0.875in, 1in]
+  margin_inner: 1.25in
+  margin_outer: 0.875in
+  numbering:
+    start_at: toc
+
+base:
+  # Clean, readable body text
+  font_color: #1a1a1a
+  font_size: 10.5
+  line_height_length: 15
+  line_height: $base_line_height_length / $base_font_size
+  align: justify
+  text_transform: none
+  font_style: normal
+
+vertical_rhythm: $base_line_height_length
+vertical_spacing: $vertical_rhythm
+
+link:
+  font_color: #0077CC
+  text_decoration: none
+
+# Inline code - Eisvogel style
+codespan:
+  font_size: 9
+  font_color: #D14
+  background_color: #F5F5F5
+  border_offset: 1
+  border_radius: 2
+
+# Headings - Clean and professional
+heading:
+  font_color: #1a1a1a
+  font_style: bold
+  h1_font_size: 28
+  h2_font_size: 20
+  h3_font_size: 15
+  h4_font_size: 12.5
+  h5_font_size: 11.5
+  h6_font_size: 10.5
+  line_height: 1.2
+  margin_top: $vertical_rhythm * 2
+  margin_bottom: $vertical_rhythm * 0.75
+  # Add subtle line under h2
+  h2_border_width: 0
+  h2_border_color: #DDDDDD
+
+# Title page - Eisvogel inspired
+title_page:
+  align: center
+  background_color: #FFFFFF
+  title:
+    top: 25%
+    font_size: 36
+    font_color: #1a1a1a
+    font_style: bold
+    line_height: 1.1
+  subtitle:
+    font_size: 18
+    font_color: #606060
+    font_style: italic
+    line_height: 1.3
+    margin_top: $base_font_size * 2
+  authors:
+    font_size: 16
+    font_color: #333333
+    margin_top: $base_font_size * 8
+  revision:
+    font_size: 10
+    font_color: #888888
+    margin_top: $base_font_size * 2
+
+# Block quotes - Simple style with gray background
+quote:
+  font_size: $base_font_size * 0.95
+  font_color: #555555
+  font_style: italic
+  background_color: #F5F5F5
+  border_width: 0
+  padding: [$vertical_rhythm * 0.5, $base_font_size * 1.5, $vertical_rhythm * 0.5, $base_font_size * 1.5]
+  cite_font_size: $base_font_size * 0.85
+  cite_font_color: #777777
+
+# Code blocks - Eisvogel style with line numbers support
+code:
+  font_size: 8.5
+  padding: 10
+  line_height: 1.45
+  background_color: #F5F5F5
+  border_color: #DDDDDD
+  border_radius: 4
+  border_width: 0.5
+  highlight_background_color: #FFFFCC
+
+# Callouts/Admonitions - Eisvogel colored boxes
+admonition:
+  column_rule_color: #DDDDDD
+  column_rule_width: 0.5
+  padding: [10, 12, 10, 12]
+  border_radius: 4
+  border_width: 1
+  label:
+    font_size: $base_font_size
+    font_style: bold
+    text_transform: uppercase
+  # Eisvogel-style colors for different admonition types
+  note:
+    label:
+      font_color: #0077CC
+    border_color: #0077CC
+    background_color: #E7F2FA
+  tip:
+    border_color: #F0AD4E
+    background_color: #FFF8E1
+    border_width: [0, 0, 0, 3]
+    label:
+      font_color: #E67E22
+      font_style: bold
+    icon:
+      tip:
+        stroke_color: #E67E22
+        size: 24
+  important:
+    label:
+      font_color: #FF8800
+    border_color: #FF8800
+    background_color: #FFF4E6
+  warning:
+    label:
+      font_color: #DD0000
+    border_color: #DD0000
+    background_color: #FFEBEB
+  caution:
+    label:
+      font_color: #CC5500
+    border_color: #CC5500
+    background_color: #FFF0E6
+
+# Lists - subtle and clean
+list:
+  indent: $base_font_size * 1.5
+  item_spacing: $vertical_rhythm / 2.5
+  marker_font_color: #0077CC
+
+description_list:
+  term_font_style: bold
+  term_font_color: #1a1a1a
+  term_spacing: $vertical_rhythm / 4
+  description_indent: $base_font_size * 1.5
+
+# Tables - Professional Eisvogel style
+table:
+  background_color: #FFFFFF
+  font_size: $base_font_size * 0.95
+  head:
+    font_size: $base_font_size * 0.95
+    font_color: #FFFFFF
+    font_style: bold
+    background_color: #3B6EA5
+    align: center
+  body:
+    background_color: #FFFFFF
+    stripe_background_color: #F9F9F9
+  foot:
+    background_color: #F0F0F0
+    font_style: italic
+    font_size: $base_font_size * 0.9
+  border_color: #CCCCCC
+  border_width: 0.5
+  cell_padding: [4, 6, 4, 6]
+
+# Table of Contents - Clean hierarchy
+toc:
+  font_size: 10
+  line_height: 1.5
+  title:
+    font_size: 22
+    font_style: bold
+    font_color: #1a1a1a
+  indent: $base_font_size * 1.5
+  dot_leader:
+    font_color: #CCCCCC
+    levels: 2 3
+  h1_font_style: bold
+  h2_font_style: normal
+
+# Running headers and footers - Book style
+header:
+  height: $base_line_height_length * 2.5
+  line_height: 1
+  vertical_align: middle
+  font_size: 9
+  font_color: #666666
+  recto:
+    right:
+      content: '{chapter-title}'
+  verso:
+    left:
+      content: '{chapter-title}'
+  border_color: #DDDDDD
+  border_width: 0.25
+
+footer:
+  height: $base_line_height_length * 2.5
+  line_height: 1
+  vertical_align: middle
+  font_size: 9
+  font_color: #666666
+  recto:
+    right:
+      content: '{page-number}'
+  verso:
+    left:
+      content: '{page-number}'
+  border_color: #DDDDDD
+  border_width: 0.25
+
+# Images
+image:
+  align: center
+
+# Captions - Eisvogel style
+caption:
+  align: center
+  font_size: $base_font_size * 0.9
+  font_style: italic
+  font_color: #666666
+  margin_inside: $vertical_rhythm / 3
+  margin_outside: $vertical_rhythm
+
+# Sidebar - Highlighted boxes
+sidebar:
+  background_color: #F0F4F8
+  border_color: #0077CC
+  border_radius: 4
+  border_width: 1
+  padding: [10, 12, 10, 12]
+  title:
+    font_size: $base_font_size * 1.1
+    font_color: #0077CC
+    font_style: bold
+    align: left
+
+# Example blocks
+example:
+  background_color: #F8F8F8
+  border_color: #AAAAAA
+  border_radius: 4
+  border_width: 1
+  padding: [10, 12, 10, 12]
+
+# Footnotes
+footnotes:
+  font_size: $base_font_size * 0.85
+  item_spacing: $vertical_rhythm / 3
+
+# Index
+index:
+  column_gap: 24
+  font_size: $base_font_size * 0.95
+
+# Prose (paragraph spacing)
+prose:
+  margin_bottom: $vertical_rhythm
+
+# Thematic break (horizontal rule)
+thematic_break:
+  border_color: #CCCCCC
+  border_width: 0.5
+  margin_top: $vertical_rhythm
+  margin_bottom: $vertical_rhythm

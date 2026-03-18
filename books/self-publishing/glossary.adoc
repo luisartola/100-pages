@@ -1,0 +1,34 @@
+// Términos del glosario para Auto-publicación: Por qué y Cómo
+// Uso desde capítulos: <<gloss-término,Texto a mostrar>>
+// Ejemplo: El <<gloss-asciidoc,AsciiDoc>> es un formato de texto plano...
+
+[glossary]
+[[gloss-asciidoc]]
+AsciiDoc:: Lenguaje de marcado en texto plano para escribir documentación técnica, artículos, libros y otros contenidos. Se puede convertir a múltiples formatos de salida como PDF, EPUB y HTML.
+
+[[gloss-autopublicacion]]
+Auto-publicación (Self-publishing):: Proceso de publicar un libro u otro contenido de forma independiente, sin una editorial tradicional. El autor controla todo el proceso: escritura, diseño, distribución y marketing.
+
+[[gloss-kdp]]
+KDP (Kindle Direct Publishing):: Plataforma de Amazon que permite a los autores publicar y vender libros en formato digital (Kindle) y en papel (print-on-demand) de forma independiente.
+
+[[gloss-epub]]
+EPUB:: Formato estándar abierto para libros electrónicos. Es el formato más ampliamente soportado por lectores de e-books (excepto Kindle, que usa su propio formato).
+
+[[gloss-pdf]]
+PDF (Portable Document Format):: Formato de documento que preserva el diseño exacto de la página. Utilizado para la versión impresa del libro y para previsualización.
+
+[[gloss-docker]]
+Docker:: Plataforma de contenedores que permite ejecutar aplicaciones en entornos aislados y reproducibles. En este proyecto, se usa para garantizar builds consistentes sin instalar dependencias localmente.
+
+[[gloss-print-on-demand]]
+Print-on-demand (POD):: Modelo de impresión donde los libros se imprimen individualmente a medida que se reciben pedidos, eliminando la necesidad de grandes tiradas de impresión.
+
+[[gloss-llm]]
+LLM (Large Language Model):: Modelo de inteligencia artificial entrenado con grandes cantidades de texto, capaz de generar contenido escrito. Ejemplos: GPT, Claude, Gemini.
+
+[[gloss-backend]]
+Backend (AsciiDoc):: Formato de salida al que se convierte un documento AsciiDoc. Los backends principales son `pdf`, `epub` y `html`.
+
+[[gloss-prepress]]
+Prepress:: Configuración de AsciiDoc para documentos destinados a impresión profesional. Activa numeración de páginas física y otros ajustes necesarios para producción editorial.

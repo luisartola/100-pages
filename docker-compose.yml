@@ -1,0 +1,7 @@
+services:
+  asciidoctor:
+    build: .
+    image: asciidoctor-book:latest
+    volumes:
+      - .:/documents
+    working_dir: /documents

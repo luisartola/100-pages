@@ -1,0 +1,10 @@
+[[uso-llm]]
+== Uso de LLMs para proof-reading
+
+[TIP]
+====
+**¿Qué es el _proof-reading_?** +
+El _proof-reading_ (corrección de pruebas) es la etapa final de revisión de un texto antes de su publicación.
+Se centra en detectar y corregir errores de ortografía, gramática, puntuación, formato y consistencia tipográfica.
+A diferencia de la edición de contenido (_editing_), que puede modificar estructura o estilo, el _proof-reading_ asume que el texto ya está en su forma casi definitiva y busca únicamente pulir los detalles superficiales.
+====

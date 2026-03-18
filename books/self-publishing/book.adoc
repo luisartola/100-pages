@@ -1,0 +1,73 @@
+= Tus 100 páginas: Autopublica por el placer de escribir sin el dolor de configurar
+Luis Artola <luisartola1@gmail.com>
+v2.0, 2026-01-04
+:doctype: book
+:toc: left
+:toclevels: 3
+:sectnums:
+:sectnumlevels: 3
+:icons: font
+:source-highlighter: rouge
+:imagesdir: images
+:bibtex-file: bibliography.bib
+:bibtex-style: apa
+:bibtex-order: alphabetical
+:stem: latexmath
+:!figure-caption:
+:chapter-signifier: Capítulo
+:appendix-caption: Apéndice
+:listing-caption: Listado
+:table-caption: Tabla
+:example-caption: Ejemplo
+:xrefstyle: short
+:toc-title: Índice de contenidos
+:caution-caption: Precaución
+:important-caption: Importante
+:note-caption: Nota
+:tip-caption: Consejo
+:warning-caption: Advertencia
+:last-update-label: Última actualización
+:preface-title: Prefacio
+:front-cover-image: image:cover.jpg[]
+
+// Configuración específica para PDF
+ifdef::backend-pdf[]
+:media: prepress
+:pdf-folio-placement: physical
+endif::[]
+
+// Habilitar funciones experimentales
+:experimental:
+
+[dedication]
+== Dedicatoria
+
+A las personas que aman escribir y compartir conocimiento.
+
+[preface]
+== Prefacio
+
+include::essays/preface.adoc[]
+
+include::essays/why.adoc[]
+
+include::essays/using-llm-for-proof-reading.adoc[]
+include::essays/publishing-workflow.adoc[]
+
+[appendix]
+include::essays/writing-guide.adoc[]
+
+[glossary]
+== Glosario
+
+include::glossary.adoc[]
+
+[bibliography]
+== Referencias
+
+bibliography::[]
+
+ifdef::backend-pdf[]
+[index]
+== Índice
+endif::[]
