@@ -1,0 +1,59 @@
+= We Are Business
+Luis Artola; Iván Moreno; Ricardo Guzmán; Manu Valverde; Joser; Alejandro; Victor
+v1.0, 2026-04-19
+:doctype: book
+:toc: left
+:toclevels: 3
+:sectnums:
+:sectnumlevels: 3
+:icons: font
+:source-highlighter: rouge
+:imagesdir: images
+:bibtex-file: bibliography.bib
+:bibtex-style: apa
+:bibtex-order: alphabetical
+:stem: latexmath
+:!figure-caption:
+:chapter-signifier: Chapter
+:appendix-caption: Appendix
+:listing-caption: Listing
+:table-caption: Table
+:example-caption: Example
+:xrefstyle: short
+:toc-title: Table of Contents
+
+// PDF-specific configuration
+ifdef::backend-pdf[]
+:media: prepress
+:pdf-folio-placement: physical
+endif::[]
+
+// Enable experimental features
+:experimental:
+
+[preface]
+== Preface
+
+This book began as something else. A few years ago, one of us published _Software Economics_ through Leanpub (https://leanpub.com/software-economics[leanpub.com/software-economics])—a slim volume exploring the relationship between software development and business value. That book planted a seed. Over time, the ideas in it grew, shifted, and demanded a fuller treatment. _We Are Business_ is the result of that evolution: not a second edition, but a reimagining.
+
+It is also an experiment. Seven people—Luis Artola, Iván Moreno, Ricardo Guzmán, Manu Valverde, Joser, Alejandro, and Victor—decided to write a book together. Not divide it up and stitch the pieces back, but genuinely co-write it. We debated structure, challenged each other's assumptions, and rewrote passages until no single voice dominated. The process was messy, slow, and occasionally frustrating. We believe the book is better for it.
+
+What you hold is honest work from people who care about the craft of building software and the business that surrounds it. We hope it serves you well. If it sparks a conversation, even better—that is how this whole thing started.
+
+include::chapters/chapter01.adoc[]
+
+[glossary]
+== Glossary
+
+include::glossary.adoc[]
+
+[bibliography]
+== References
+
+bibliography::[]
+
+ifdef::backend-pdf[]
+[index]
+== Index
+endif::[]
+

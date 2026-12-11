@@ -1,0 +1,541 @@
+== We Are Business
+
+No team in the company is pursuing a different goal; not Business, not
+Product, not even Technology. We either succeed or fail together. We all
+are "The Business". And that's what this book is all about.
+
+We, the writers, are software engineers. However, Our goal is to
+strengthen the bounds between Technology and any other discipline.
+
+We don't build software just for the sake of building software; rather,
+We protect an ((investment)). Indeed, We ourselves are an investment that
+our company undertakes through the cost of our payroll. Therefore
+software is one of the ways a company turns money, time, attention, and
+judgment into capability, capability into value, and value into return
+of investment.
+
+((Software economics)) matters because software shapes the economy of the
+product:
+
+* Every design decision
+* Every release delay
+* Every tool
+* Every process/methodology
+* Every…thing
+
+Do you know how to justify those from an economic perspective? Are you
+able to assess the risk? Or the cost? Or the value?
+
+Software economics is a lens. A way of looking at software that gives us
+a mindset where
+
+every action We take has an economic impact on the product.
+
+The usual conflict between Business and Technology is often poorly
+framed. Product wants more features. Technology wants enough technical
+health to keep delivering them. At close distances that looks like a
+misalignment in priorities.
+
+It is not.
+
+We do not just build features. We build ((outcome,outcomes)).
+
+We do not just refactor. We decrease the ((cost of change)).
+
+We do not just pair. We share knowledge.
+
+The product has to survive in the market. It has to justify the money
+being spent on it. It has to create enough return to deserve further
+investment.
+
+=== Protecting an Investment
+
+[TIP]
+====
+An investment is an attempt to obtain a future benefit out of the
+expenditure of some resources.
+====
+
+We invest in uncertain scenarios. We invest before knowing the answer.
+We invest before users tell us what they actually want. We invest before
+risks become visible. We invest taking the chances that an unwanted
+future doesn’t materialize. That is why solving problems with software
+cannot be understood as a deterministic activity that fits in a plan.
+
+Protecting an investment is not about spending as little as possible, it
+is about spending with intent.
+
+Our salary is an investment that our companies make on their business.
+
+To protect an investment well, we need to analyze from several angles.
+Some useful questions could be:
+
+* Which is the consequence of being wrong?
+* Which is the cost of changing direction?
+* Which would be a fair value that justifies the cost of doing so?
+
+Those questions can be worked out by understanding the three core
+variables of any investment: ((profitability)), ((liquidity)) and ((risk)).
+
+No variable can be understood on its own. There is a tension between
+them that needs to be adjusted for each project, team and situation and
+should be part of our day to day vocabulary.
+
+==== Profitability
+
+[TIP]
+====
+Profitability represents the benefit relative to the total investment
+after a period of time.
+====
+
+If we build a certain product that can be sold, we can decide to invest
+in innovation, for example, buying a tool that allows us to build twice
+as fast. Since we can sell twice as many goods, after some time we will
+cover the cost of the tool and start obtaining profit thanks to the
+extra production. Profitability would be zero right after the tool
+purchase and will increase after the _((break even))_ event.
+
+Software is, by definition, a tool to automate processes in the pursuit
+of profitability. The number of closed tickets does not imply profit.
+Nor does how many lines of code We write.
+
+If our software product has friction on the onboarding process,
+investing on improving the ((conversion funnel)) may increase the converted
+users, thus bringing profitability once those users are monetized on
+their journey.
+
+From these two examples, it becomes obvious that We cannot detach value
+from the cost of achieving it.
+
+==== Cost vs Value
+
+Most organizations find cost easier to discuss than value.
+
+That is not surprising.
+
+The cost is visible. It appears in budgets, invoices, payslips, cloud
+bills, consulting fees, and vendor contracts. Value is harder. It has to
+be interpreted. It often shows up indirectly through changes in user
+behavior, customer retention, support load, operational stability, or
+speed of learning.
+
+We can naively think that when we do nothing, the cost is zero, but that
+would be a mistake. Doing nothing is a loss since it implies no benefit
+out of the investment required to stay idle.
+
+Everybody talks about adding value, but fewer talk about what value
+really means.
+
+The confusion usually comes from mixing together two different ideas.
+
+* ((Output)): a measure of what the team ships thus, an investment
+* ((Outcome)): a measure of the value increment as a consequence of the
+output thus, a profit
+
+A team may produce a large amount of output and still create little to
+no value. A team may also improve the throughput and ship faster but
+still miss the point.
+
+That is why value sits much closer to outcome than to output.
+
+Releasing something provides no value. Value appears when reality gets
+better.
+
+We create value when our deliverables are meaningful for the users.
+Customers reach first value sooner. Revenue increases. Retention
+improves. A painful operational constraint disappears. Fewer people
+abandon onboarding. Error rates go down.
+
+There is a cost that teams often ignore. A feature does not cost us only
+when we build it. It also costs us while it exists. More code has to be
+understood, carried through future changes, explained to new team
+members, supported in production, and kept aligned with evolving
+dependencies, tools, and practices. That continuing burden is part of
+the real cost of software.
+
+More software is not only more capability. It is also more of a burden.
+
+If a feature does not create enough value to justify both its initial
+cost and its continuing cost of existence, then the decision was weaker
+than it first appeared.
+
+That is what cost control must never become the only compass. Good cost
+control protects the value. Bad cost control suffocates value.
+
+==== Risk
+
+[TIP]
+====
+Risk is the probability of an adverse event and its consequences. We can
+characterize it as a probability of failure (small, medium, high)
+multiplied by a perceived effect (small, medium, large).
+====
+
+Profitability implies risks. Our goal is to maximize the profit while
+minimizing the risk We assume to get there.
+
+Assuming that the return on investment is worth pursuing, We should
+assess how exposed We are to our assumptions being wrong? How shall We
+deal with uncertainty?
+
+Not all uncertainty is equally dangerous. Some wrongs are relatively
+inexpensive to correct, while others are critically expensive. Some are
+frequent but minor, while some are rare and severe.
+
+We find technical risks as we find product risks. Dependency, timing,
+coordination, and knowledge-related risks. The shape of the risk
+changes, but the underlying economic issue does not.
+
+Risk analysis helps us isolate those cases, rather than dealing with all
+uncertainty all at once.
+
+==== Mitigating Risk
+
+It is impossible to completely remove risk, but We can do quite a lot in
+order to mitigate it. Our main strategy being: ((iteration)), ((reversibility))
+and keeping Our options open. cite:[Beck2004]
+
+How to iterate on risks:
+
+* Identify them
+* Prioritize by probability and severity
+* List a series of options that could help mitigate them
+* Implement the simplest option
+* Measure the extent to which it mitigates the risk
+* Start over
+
+When we discuss risk, we need to talk about probabilities. Since We
+don’t know what will actually happen, instead of spending on something
+we don’t feel strong about, we can use techniques that allow us to
+postpone that expense as long as possible, until we have as much
+information as we can.
+
+While those techniques allow us to manage uncertainty, not _every_
+option can be kept open.
+
+==== Opportunity Cost
+
+[TIP]
+====
+((Opportunity cost)) is the value of the best alternative we gave up when we
+chose the current path.
+====
+
+If preserving options has value, then losing options has a cost.
+
+Such cost does not appear on a budget entry, but Teams pay it anyway.
+
+Imagine a large initiative that absorbs all of the team’s effort for
+months. While that work is ongoing, other potential projects fall out of
+capacity. A critical bottleneck will remain unresolved, or a market
+opportunity may appear, but We do not act on it.
+
+In software, opportunity cost quickly grows when work becomes too large
+or too parallel. The more capital, time, and focus are trapped in
+unfinished work, the more expensive the ignored alternatives become.
+
+That is why large batches of work are not just slow. They are an
+economic risk. They trap investment in ongoing work and delay the moment
+when the organization can learn, redirect, or capture something better.
+
+On the other hand, if features are small, it is much easier to shift
+focus and seize opportunities. It is a matter of opportunity cost: if we
+cannot finish something and change focus easily, there will always be
+valuable alternatives that we are missing out on.
+
+This is also why low ((Work in Progress)) (WIP) is not just a process
+preference. It is an economic-wise discipline. Small slices reduce the
+cost of choosing because they shorten the time during which alternatives
+remain blocked.
+
+There is a related trap here. Organizations often assume that the
+healthiest system is the one in which everyone is busy all the time. It
+feels efficient. It looks disciplined. In reality, a system optimized
+for keeping every person occupied can end up congested, overloaded, and
+slow. Activity rises while delivery suffers.
+
+A system can be full of motion and void of progress.
+
+((Utilization)) measures the percentage of available team capacity dedicated
+to productive work. When utilization becomes the primary target, work
+piles up, queues grow, and value stops moving. Some visible slack is not
+waste. It is often part of what allows flow to exist.
+
+A team that ignores opportunity cost can look committed while becoming
+strategically clumsy. It loses its ability to move. A highway at full
+capacity becomes a parking lot.
+
+==== Reversible Decisions
+
+Decisions are less risky when we have a smaller surface of impact.
+
+If we can undo the path we took, we are less reluctant to take it.
+
+There are irreversible decisions, but most can be made ((reversible decisions,reversible)) if we
+invest in making them so.
+
+For example, when you start developing an application, you’ll typically
+consider what kind of data persistence you’ll use, but you could just
+start with an in-memory database behind an interface to validate your
+idea and, once it is proved to be valuable, simply switch the
+implementation to PostgreSQL.
+
+We invested into designing the proper abstraction and in building the
+interface boilerplate, but deferring that decision allows us to make
+this decision reversible, painless and cheap.
+
+The other side of the coin would be to invest in abstracting something
+that we do not plan to change. Sometimes we get dragged by the
+development inertia and We build "just in case". Premature abstractions,
+((overengineering)), or ((YAGNI)) may allow reversible decisions, but they are
+bad investments.
+
+==== Real Options
+
+Once uncertainty is real, the quality of a decision depends not only on
+_what_ we choose, but on _when_ we commit.
+
+The one-liner lesson is straightforward: Delay commitment as long as you
+can, as long as you do not come up with a reason not to.
+
+That does not mean neverending delay, nor procrastination. It means
+recognizing that irreversible commitments are riskier when the
+environment is still unclear, and that it is worth preserving
+flexibility until the last responsible moment.
+
+Flexibility is not indecision. It is the economic value under
+uncertainty.
+
+In software teams, preserving ((real options,options)) can be translated into specific
+practices, techniques and patterns: cite:[Olsson2013]
+
+* Small and frequent deliveries let us learn sooner and change direction
+with less waste.
+* Deferring commitment can bring opportunities to leverage market
+timings.
+* Incremental design prevents buying speculative flexibility too early.
+* Shared knowledge builds teams with broader capability that can respond
+to emerging constraints more easily than a team trapped behind one
+specialist.
+
+Software for small telecommunications networks (up to 5000 subscribers).
+New fiber optic provision software with a very aggressive time to
+market:
+
+* First rollout version with python serialization to file as persistence
+* After one month, we added a python text search to the persistence
+layer
+* After two months, we migrated the persistence layer to Redis to
+improve performance
+* 5 or 6 months later, we migrated the persistence to MySQL with
+Full-Text Search once we saw the growth trends
+
+This approach allowed us to roll out a new product line in less than two
+months and evolve the product during the last ten years.
+
+==== Risk Aversion
+
+Every team has a different relation with ((risk aversion,risk)) depending on the domain of
+the project, the politics, or even the personalities involved.
+
+Risk is not an absolute measure, and comparing different projects may
+lead to dangerous scenarios. cite:[DeMarco2003] cite:[Fairbanks2010]
+
+We as a team are responsible to analyze our project constraints and
+define how and when we can expose ourselves to risk.
+
+When a project is developed by high-performing, highly-aligned
+professionals, it is common that risk is handled differently than in a
+team with less experienced people. As we just discussed, the ability to
+keep options open and to revert decisions taken is heavily related with
+experience and knowledge.
+
+Some projects, such as those that may imply danger to humans, accept
+less risk than, let’s say, projects that aim for entertainment.
+Governments usually play a role through legislation that frames our risk
+exposure behind legal constraints we must enforce.
+
+By the nature of software products, We can find ourselves in a highly
+disruptive project where legislation has not yet caught up. In such
+scenarios, risk taken may not be evident, and ethics are usually the
+reference that shall bound it.
+
+==== Liquidity
+
+[TIP]
+====
+Liquidity reflects the speed at which you can change things.
+====
+
+A healthy and liquid system is one that allows for many changes easily
+and constantly.
+
+So far we have looked at ((return on investment,return of investment)) and exposure. The third
+question is different. After we commit, how easily can we still move?
+
+* Work piles up across too many initiatives.
+* Critical knowledge gets stuck in one person.
+* Deployment becomes fragile.
+* Every release needs heavy coordination.
+* Changes cannot be split into useful smaller increments.
+* Teams keep too much work open at once.
+* Specialists become bottlenecks.
+* Reallocation becomes painful.
+
+Does this sound familiar?
+
+By the time a new priority appears, We have little room to react.
+Liquidity, in this context, is the ability to redirect effort,
+attention, knowledge, and investment quickly toward the most valuable
+next move.
+
+A useful way to think about liquidity is strategic freedom. It is Our
+ability to keep moving after it has been committed. A liquid system is
+not one that moves necessarily fast, but one that can move without
+excessive loss.
+
+Low liquidity shows up in very recognizable forms.
+
+* Too much Work in Progress (WIP).
+* Too many dependencies.
+* Too much knowledge concentration.
+* Too many partially completed initiatives.
+* Too much friction in releasing.
+* Too little ability to pause, re-slice, or redirect.
+
+High liquidity protects the ability to change. It allows the
+organization to move capital and attention toward what now appears most
+valuable, instead of remaining hostage to yesterday’s commitments.
+
+In software, that usually means smaller deliveries, stronger delivery
+mechanisms, shared capability, limited parallel work, and a bias toward
+finishing useful increments rather than starting impressive ones.
+
+Even if the system is liquid, it would be pointless if we couldn't get
+to the market in time.
+
+==== Time to Market
+
+[TIP]
+====
+((Time to Market)) (TTM) is the elapsed time between starting work on a
+product, feature, or capability and having it available for customers.
+====
+
+If you are faster than your competition, you are likely to be more
+competitive, and since your product has been available longer.
+
+Imagine that implementing the full value of an idea takes six months.
+However, in one month, we can deliver enough to the market to validate
+the _market fit_.
+
+Earlier delivery gives earlier learning. Earlier revenue. Earlier user
+feedback. Earlier evidence that assumptions were right or wrong. Earlier
+chances to reinvest in what works. Earlier opportunities to change
+course before the cost of being wrong becomes too high.
+
+Moreover, if you arrive later than your competition, there is likely to
+be a large number of users used to another product and see no reason to
+try yours.
+
+That is why Time to Market (TTM) matters.
+
+Protecting an investment means caring not only about what we eventually
+deliver, but about how long it takes for useful value to meet reality.
+
+=== Maximizing Return on Investment
+
+Once value, uncertainty, liquidity, and timing are clearly understood,
+the next step is to focus more deliberately on upside. Some investments
+merely hold their ground, while others deliver stronger returns because
+they are better structured, more effectively reused, refined through
+faster learning, or scaled with greater intelligence.
+
+==== Return on Investment
+
+[TIP]
+====
+((Return on Investment)) is a way to measure profitability. It is the amount
+of benefit divided by the investment required.
+====
+
+Economists express it as a ratio:
+
+_Return on Investment (ROI) = (Benefit - Investment) / Investment_ cite:[Beck2016]
+
+It gives us a quick signal of whether an initiative may justify its
+cost, though this is only a starting point. Although the formula is
+quite simple, the decisions that derive from it are not.
+
+ROI alone does not tell us when the return arrives. It does not tell us
+how uncertain it is. It does not tell us what was blocked while waiting.
+It does not tell us how much freedom remains after committing. That
+matters because headline return is not the same as a good economic
+decision.
+
+Ten “units of value” now can be stronger than one hundred later if early
+value reduces uncertainty, accelerates learning, or enables reinvestment
+before conditions shift.
+
+Return is not only _what_ comes back. It is _when_ it comes back, _how_
+reliably it does, and what it _costs_ us while we wait.
+
+This is why Return on Investment (ROI) has to be read in context.
+
+We should not choose work only by visible upside. We should ask:
+
+* How soon does value appear?
+* How likely is it to materialize?
+* What does it block while it is in progress?
+* How much freedom remains once it is released?
+
+That is the difference between describing return and managing it.
+
+==== Amortization
+
+[TIP]
+====
+((Amortization)) is the process of spreading the cost of a durable
+investment over time.
+====
+
+Some work looks expensive only because we are looking too early. That is
+where amortization begins.
+
+Picture a team that spends time automating a deployment pipeline. In the
+first week, it looks like a delay. Feature count does not increase.
+Nothing new appears in the product. From a shallow view, it looks like
+cost without benefit.
+
+But that is just because the time horizon is too narrow.
+
+If such automation removes repetition, reduces errors, shortens release
+cycles, and makes delivery safer, its cost is not paid once but paid
+back repeatedly.
+
+That is what amortization helps explain.
+
+Software teams face this constantly. Deployment automation, testing,
+observability, build improvement or refactoring feel expensive upfront,
+but become economically strong over time because they reduce friction
+again and again.
+
+The same applies to automated tests. Each test has an upfront cost, but
+that cost is spread across every future change that becomes safer and
+cheaper.
+
+This does not mean every enabling investment is justified. It means
+immediate visibility is not the only form of value.
+
+Amortization is not an excuse. It does not justify speculative
+platforms, premature abstractions, or large infrastructure bets based on
+imagined reuse. For amortization to hold, repeated use must be
+plausible, not hypothetical.
+
+The question is not, can we imagine using this later? It is, will we use
+it often enough for the investment to pay back with reasonable
+confidence?
+
+That is the line between disciplined investment and technical
+indulgence.

@@ -8,11 +8,19 @@ allowed-tools: Bash, Write
 
 Generate draw.io diagrams as native `.drawio` files. Optionally export to PNG, SVG, or PDF with the diagram XML embedded (so the exported file remains editable in draw.io).
 
+## ⚠️ MANDATORY: Read Style Guide First
+
+Before generating any diagram, read and apply **[STYLE-GUIDE.md](STYLE-GUIDE.md)**:
+- **Consistent colors/shapes** for modules, edges, backgrounds, and text
+- **Multi-step rule:** sequences/comparisons → one separate image per step (not one combined image)
+- **Fixed module size:** 120×60, rounded, bold
+- **Edge style:** orthogonalEdgeStyle, rounded=1
+
 ## How to create a diagram
 
 1. **Generate draw.io XML** in mxGraphModel format for the requested diagram
-2. **Write the XML** to a `.drawio` file in the current working directory using the Write tool
-3. **If the user requested an export format** (png, svg, pdf), export using the draw.io CLI with `--embed-diagram`, then delete the source `.drawio` file
+2. **Write the XML** to a `.drawio` file using a **Python script** (see "CLI export pitfalls" section below for why). Do NOT use the IDE Write tool or shell heredocs for XML content — they produce empty or corrupted files
+3. **If the user requested an export format** (png, svg, pdf), export using the draw.io CLI, then delete the source `.drawio` file. Always verify the output dimensions are reasonable (> 500px)
 4. **Open the result** — the exported file if exported, or the `.drawio` file otherwise
 
 ## Choosing the output format
@@ -80,7 +88,7 @@ Key flags:
 - Use a descriptive filename based on the diagram content (e.g., `login-flow`, `database-schema`)
 - Use lowercase with hyphens for multi-word names
 - For export, use double extensions: `name.drawio.png`, `name.drawio.svg`, `name.drawio.pdf` — this signals the file contains embedded diagram XML
-- After a successful export, delete the intermediate `.drawio` file — the exported file contains the full diagram
+- **ALWAYS keep the `.drawio` source file alongside the exported file. NEVER delete it.** Both files must be committed to the repository so diagrams remain editable in future sessions
 
 ## XML format
 
@@ -231,6 +239,82 @@ Set `parent="containerId"` on child cells. Children use **relative coordinates**
 For the complete draw.io style reference: https://www.drawio.com/doc/faq/drawio-style-reference.html
 
 For the XML Schema Definition (XSD): https://www.drawio.com/assets/mxfile.xsd
+
+## CRITICAL: CLI export pitfalls (learned 2026-04-18)
+
+These issues cause silent failures or near-empty PNG/SVG exports. Follow all rules below.
+
+### 1. Write .drawio files via Python, NOT via IDE tools or heredocs
+
+The IDE file-creation tools and shell heredocs can produce empty or corrupted XML files. **Always use a Python script** to write `.drawio` files:
+
+```python
+# /tmp/gen-diagram.py
+xml = """<mxfile host="app.diagrams.net" ...>
+  ...
+</mxfile>
+"""
+
+path = "books/mybook/diagrams/my-diagram.drawio"
+with open(path, "w") as f:
+    f.write(xml.strip())
+
+# Then export
+import subprocess
+subprocess.run([
+    "/Applications/draw.io.app/Contents/MacOS/draw.io",
+    "-x", "-f", "png", "-s", "2", "-b", "20",
+    "-o", path.replace(".drawio", ".drawio.png"),
+    path
+])
+```
+
+### 2. NEVER use swimlane/group containers with child `parent=` for CLI export
+
+The draw.io CLI **silently fails or renders only 1 element** when cells use `parent="containerId"` (swimlane children). This works in the draw.io GUI but **breaks CLI export**.
+
+```xml
+<!-- BAD: CLI export will fail or render nearly empty -->
+<mxCell id="container" style="swimlane;..." vertex="1" parent="1">
+  <mxGeometry x="100" y="100" width="400" height="200" as="geometry" />
+</mxCell>
+<mxCell id="child1" value="Inside" parent="container" vertex="1">  <!-- BREAKS CLI -->
+  <mxGeometry x="20" y="40" width="120" height="60" as="geometry" />
+</mxCell>
+
+<!-- GOOD: All elements use parent="1", simulate container with a background rectangle -->
+<mxCell id="container" value="" style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="100" y="100" width="400" height="200" as="geometry" />
+</mxCell>
+<mxCell id="label" value="Container Title" style="text;fontSize=15;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+  <mxGeometry x="110" y="105" width="200" height="25" as="geometry" />
+</mxCell>
+<mxCell id="child1" value="Inside" style="rounded=1;" vertex="1" parent="1">  <!-- parent="1" OK -->
+  <mxGeometry x="120" y="140" width="120" height="60" as="geometry" />
+</mxCell>
+```
+
+### 3. Avoid HTML entities in `value` attributes for CLI export
+
+`&lt;b&gt;`, `&lt;br&gt;`, `&#10;` in `value=` attributes can cause partial rendering. Use plain text and `fontStyle=1` for bold instead:
+
+```xml
+<!-- BAD for CLI -->
+<mxCell value="&lt;b&gt;Title&lt;/b&gt;&lt;br&gt;subtitle" .../>
+
+<!-- GOOD for CLI -->
+<mxCell value="Title - subtitle" style="...;fontStyle=1;" .../>
+```
+
+### 4. Verify export dimensions after every export
+
+Always check the PNG dimensions after export. A tiny image (< 200px) means the export silently failed:
+
+```python
+import subprocess
+result = subprocess.run(["file", png_path], capture_output=True, text=True)
+print(result.stdout)  # Should show dimensions > 1000px for a real diagram
+```
 
 ## CRITICAL: XML well-formedness
 

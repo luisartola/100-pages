@@ -1,0 +1,56 @@
+// Glossary terms for "We Are Business"
+// Usage from chapters: <<gloss-term,Display text>>
+
+[[gloss-investment]]
+Investment:: An attempt to obtain a future benefit out of the expenditure of some resources.
+
+[[gloss-profitability]]
+Profitability:: The benefit relative to the total investment after a period of time.
+
+[[gloss-liquidity]]
+Liquidity:: The speed at which you can change things. In software, the ability to redirect effort, attention, knowledge, and investment quickly toward the most valuable next move.
+
+[[gloss-risk]]
+Risk:: The probability of an adverse event and its consequences, characterized as probability of failure multiplied by perceived effect.
+
+[[gloss-roi]]
+Return on Investment (ROI):: A measure of profitability calculated as (Benefit - Investment) / Investment. Must be read in the context of timing, uncertainty, and opportunity cost.
+
+[[gloss-opportunity-cost]]
+Opportunity Cost:: The value of the best alternative given up when choosing the current path.
+
+[[gloss-amortization]]
+Amortization:: The process of spreading the cost of a durable investment over time through repeated use.
+
+[[gloss-ttm]]
+Time to Market (TTM):: The elapsed time between starting work on a product, feature, or capability and having it available for customers.
+
+[[gloss-wip]]
+Work in Progress (WIP):: The amount of work that has been started but not yet finished. High WIP reduces liquidity and increases opportunity cost.
+
+[[gloss-output]]
+Output:: A measure of what the team ships; an investment.
+
+[[gloss-outcome]]
+Outcome:: A measure of the value increment as a consequence of the output; a profit.
+
+[[gloss-break-even]]
+Break Even:: The point at which the benefit of an investment equals its cost, after which profitability begins.
+
+[[gloss-real-options]]
+Real Options:: A strategy of delaying irreversible commitments until the last responsible moment in order to preserve flexibility under uncertainty.
+
+[[gloss-reversible-decisions]]
+Reversible Decisions:: Decisions that can be undone or changed at low cost, reducing risk exposure.
+
+[[gloss-risk-aversion]]
+Risk Aversion:: The degree to which a team or organization avoids exposure to risk, influenced by domain, experience, and constraints.
+
+[[gloss-utilization]]
+Utilization:: The percentage of available team capacity dedicated to productive work. Over-optimization of utilization can reduce flow and increase queues.
+
+[[gloss-software-economics]]
+Software Economics:: A lens for looking at software where every action has an economic impact on the product, encompassing cost, value, risk, and return.
+
+[[gloss-cost-of-change]]
+Cost of Change:: The expense required to modify existing software, including both the initial effort and the continuing burden of maintaining it over time.
